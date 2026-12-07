@@ -1,0 +1,7 @@
+var interviewDate: String? = nil
+
+print(interviewDate as Any)
+
+interviewDate = "15 December 2026"
+
+print(interviewDate as Any)
